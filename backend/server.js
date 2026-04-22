@@ -19,8 +19,8 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "http://socket-io-using-app-role-based.vercel.app",
-      "http://socket-io-using-app-role-b-git-a9d1a9-manimehalai3010s-projects.vercel.app",
+      "https://socket-io-using-app-role-based.vercel.app",
+      "https://socket-io-using-app-role-b-git-a9d1a9-manimehalai3010s-projects.vercel.app",
     ],
     credentials: true,
   })
@@ -42,8 +42,8 @@ const io = new Server(server, {
   cors: {
     origin: [
       "http://localhost:5173",
-      "http://socket-io-using-app-role-based.vercel.app",
-      "http://socket-io-using-app-role-b-git-a9d1a9-manimehalai3010s-projects.vercel.app",
+      "https://socket-io-using-app-role-based.vercel.app",
+      "https://socket-io-using-app-role-b-git-a9d1a9-manimehalai3010s-projects.vercel.app",
     ],
     credentials: true,
   },
